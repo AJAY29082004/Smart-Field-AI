@@ -21,16 +21,16 @@
 
 # 🚀 Smart Agriculture Automation
 
-Smart Field AI is an IoT-powered intelligent agriculture system designed to automate irrigation and fertilizer distribution using real-time sensor monitoring and embedded control systems.
+Smart Field AI is an intelligent IoT-powered agriculture automation system designed for:
 
-The system combines:
+- 🌱 Smart Irrigation
+- 💧 Automated Water Distribution
+- 🧪 Fertilizer Mixing Control
+- 📡 Real-Time Monitoring
+- 🤖 Embedded AI Decision Logic
+- 🌐 Live Web Dashboard
 
-- 🌱 Soil Moisture Analysis
-- 💧 Smart Irrigation
-- 🧪 Fertilizer Mixing Automation
-- 📡 Real-Time IoT Dashboard
-- ⚡ Pump Control System
-- 🤖 Embedded AI Logic
+The system monitors environmental conditions using sensors and automatically controls pumps and fertilizer flow through an ESP8266-based embedded platform.
 
 ---
 
@@ -48,7 +48,7 @@ The system combines:
 
 <div align="center">
 
-<img src="images/prototype.jpg" width="85%"/>
+<img src="images/prototype.jpeg" width="85%"/>
 
 </div>
 
@@ -58,7 +58,7 @@ The system combines:
 
 <div align="center">
 
-<img src="images/smart-fertilizer-system.jpg" width="85%"/>
+<img src="images/smart-fertilizer-system.jpeg" width="85%"/>
 
 </div>
 
@@ -140,7 +140,7 @@ Soil Sensor → ESP8266 Processing
 
 # 🌐 Web Dashboard
 
-The ESP8266 creates its own WiFi access point for monitoring and control.
+The ESP8266 hosts its own WiFi access point for real-time monitoring and smart control.
 
 ## WiFi Credentials
 
@@ -179,8 +179,8 @@ Smart-Field-AI/
 │
 ├── images/
 │   ├── dashboard-ui.png
-│   ├── prototype.jpg
-│   ├── smart-fertilizer-system.jpg
+│   ├── prototype.jpeg
+│   ├── smart-fertilizer-system.jpeg
 │   ├── wiring-diagram.png
 │   └── accurate-connections.png
 │
@@ -219,15 +219,15 @@ NodeMCU 1.0 (ESP8266)
 
 ## 4️⃣ Upload Code
 
-Connect the ESP8266 and upload the code.
+Connect ESP8266 and upload the code.
 
 ---
 
 # 🌟 Future Improvements
 
 - ☁️ Cloud Database Integration
-- 📱 Mobile App Connectivity
-- 🌦️ Weather Prediction System
+- 📱 Mobile Application
+- 🌦️ Weather Prediction
 - 📈 Historical Analytics
 - 🤖 AI Crop Recommendation
 - 🔔 Telegram Notifications
