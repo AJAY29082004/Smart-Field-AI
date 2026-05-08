@@ -2,20 +2,20 @@
 
 # 🌾 SMART FIELD AI
 
-### NEXT-GEN INTELLIGENT AGRICULTURE AUTOMATION SYSTEM
+### NEXT-GENERATION AI IRRIGATION & FERTILIZER AUTOMATION SYSTEM
 
 <img src="images/dashboard-ui.png" width="100%"/>
 
 <br>
 
-<img src="https://img.shields.io/badge/AI-POWERED-00ff88?style=for-the-badge&logo=openai&logoColor=white">
-<img src="https://img.shields.io/badge/ESP8266-IOT%20CORE-0078ff?style=for-the-badge">
-<img src="https://img.shields.io/badge/SMART-FARMING-00c853?style=for-the-badge">
-<img src="https://img.shields.io/badge/STATUS-LIVE-success?style=for-the-badge">
+<img src="https://img.shields.io/badge/AI-SMART%20AGRICULTURE-00C853?style=for-the-badge">
+<img src="https://img.shields.io/badge/ESP8266-IOT%20SYSTEM-2979FF?style=for-the-badge">
+<img src="https://img.shields.io/badge/STATUS-LIVE%20MONITORING-FF6D00?style=for-the-badge">
+<img src="https://img.shields.io/badge/REALTIME-WEB%20DASHBOARD-9C27B0?style=for-the-badge">
 
 <br><br>
 
-### ⚡ Autonomous Irrigation • Smart Fertilizer Mixing • Real-Time Monitoring ⚡
+> Intelligent Embedded Farming System with Real-Time Monitoring, Smart Irrigation, Fertilizer Automation, and Live IoT Dashboard
 
 </div>
 
@@ -23,19 +23,52 @@
 
 # 🚀 SYSTEM OVERVIEW
 
-Smart Field AI is a futuristic AI-integrated smart farming platform designed to automate irrigation and fertilizer distribution using real-time environmental sensing and embedded intelligence.
+Smart Field AI is an advanced embedded agriculture automation platform designed to optimize irrigation and fertilizer distribution using real-time sensor data and intelligent control logic.
 
-The system continuously analyzes:
-- 🌱 Soil moisture
-- 💧 Water availability
-- ⚡ Pump activity
-- 🧪 Fertilizer concentration
+The system continuously monitors:
 
-and dynamically controls irrigation using an ESP8266-powered IoT architecture.
+- 🌱 Soil Moisture
+- 💧 Tank Water Level
+- ⚡ Pump Runtime
+- 🧪 Fertilizer Mixing Ratio
+
+and automatically controls pumps using an ESP8266-powered embedded IoT architecture.
 
 ---
 
-# 🖥️ LIVE CONTROL DASHBOARD
+# 🧠 HOW THE SYSTEM WORKS
+
+```text
+                ┌────────────────────┐
+                │ Soil Moisture Data │
+                └─────────┬──────────┘
+                          │
+                          ▼
+                ┌────────────────────┐
+                │ ESP8266 Controller │
+                └─────────┬──────────┘
+                          │
+         ┌────────────────┼────────────────┐
+         │                │                │
+         ▼                ▼                ▼
+
+ ┌─────────────┐  ┌──────────────┐  ┌──────────────┐
+ │ Water Pump  │  │ Fertilizer   │  │ Tank Level   │
+ │ Automation  │  │ Mixing Pump  │  │ Monitoring   │
+ └─────────────┘  └──────────────┘  └──────────────┘
+         │                │                │
+         └────────────────┼────────────────┘
+                          │
+                          ▼
+
+              ┌─────────────────────┐
+              │ Real-Time Dashboard │
+              └─────────────────────┘
+```
+
+---
+
+# 🌐 LIVE DASHBOARD INTERFACE
 
 <div align="center">
 
@@ -43,39 +76,93 @@ and dynamically controls irrigation using an ESP8266-powered IoT architecture.
 
 </div>
 
-<br>
+---
+
+# 📡 REAL-TIME SENSOR VISUALIZATION
+
+<table>
+<tr>
+<td align="center">
+
+## 🌱 Soil Moisture
+
+The soil moisture sensor continuously checks soil condition.
+
+- Low Moisture → Water Pump ON
+- Optimal Moisture → Pump OFF
+
+</td>
+
+<td align="center">
+
+## 💧 Water Tank Monitoring
+
+HC-SR04 ultrasonic sensor measures tank level in real time.
+
+- Tank Empty → Dashboard Alert
+- Tank Full → Auto Stop Protection
+
+</td>
+</tr>
+</table>
+
+---
+
+# ⚡ PUMP CONTROL SYSTEM
 
 ```text
-REAL-TIME SENSOR VISUALIZATION
-AUTO / MANUAL CONTROL
-SMART MIXING INTERFACE
-PUMP RUNTIME ANALYTICS
-LIVE IOT MONITORING
+Pump 1 → Water Irrigation System
+Pump 2 → Fertilizer Mixing System
 ```
 
+The ESP8266 controls both pumps using the L298N motor driver.
+
+### 🌊 Water Pump
+Automatically irrigates plants when soil moisture drops below threshold.
+
+### 🧪 Fertilizer Pump
+Injects fertilizer solution based on selected concentration level from dashboard slider.
+
 ---
 
-# 🌱 REAL PROTOTYPE
+# 📊 LIVE SYSTEM STATUS
 
 <div align="center">
 
-<img src="images/prototype.jpeg" width="90%"/>
+| Parameter | Live Monitoring |
+|---|---|
+| Soil Moisture | ✅ Real-Time |
+| Tank Level | ✅ Real-Time |
+| Pump Runtime | ✅ Real-Time |
+| Fertilizer Mix | ✅ Adjustable |
+| AUTO Mode | ✅ Enabled |
+| Dashboard Updates | ✅ Wireless |
 
 </div>
 
 ---
 
-# 🧪 AI FERTILIZER MIXING MODULE
+# 🌱 REAL WORKING PROTOTYPE
 
 <div align="center">
 
-<img src="images/smart-fertilizer-system.jpeg" width="90%"/>
+<img src="images/prototype.jpeg" width="85%"/>
 
 </div>
 
 ---
 
-# 🔌 SYSTEM ARCHITECTURE
+# 🧪 AI SMART FERTILIZER MIXER
+
+<div align="center">
+
+<img src="images/smart-fertilizer-system.jpeg" width="85%"/>
+
+</div>
+
+---
+
+# 🔌 HARDWARE CONNECTION ARCHITECTURE
 
 <div align="center">
 
@@ -85,61 +172,39 @@ LIVE IOT MONITORING
 
 ---
 
-# ⚡ CORE HARDWARE
+# ⚡ HARDWARE COMPONENTS
 
-| COMPONENT | DESCRIPTION |
+| Component | Function |
 |---|---|
-| ESP8266 NodeMCU | Main IoT Processing Unit |
-| L298N Driver | Pump Control Interface |
-| HC-SR04 | Water Tank Monitoring |
-| Soil Sensor | Moisture Detection |
-| DC Pumps | Irrigation & Fertilizer Flow |
+| ESP8266 NodeMCU | Main IoT Controller |
+| L298N Motor Driver | Pump Driver Control |
+| HC-SR04 Sensor | Water Level Detection |
+| Soil Moisture Sensor | Soil Analysis |
+| Water Pump | Irrigation |
+| Fertilizer Pump | Nutrient Mixing |
 | 18650 Battery Pack | Portable Power System |
 
 ---
 
-# 🧠 AI CONTROL FLOW
+# 📈 SYSTEM DATA FLOW
 
 ```text
-SOIL ANALYSIS
-      ↓
-AI DECISION ENGINE
-      ↓
-IRRIGATION / FERTILIZER CONTROL
-      ↓
-LIVE DASHBOARD UPDATE
-      ↓
-REAL-TIME SYSTEM MONITORING
-```
-
----
-
-# 🌐 SMART IOT ACCESS
-
-The ESP8266 hosts a dedicated wireless control dashboard.
-
-## WIFI CONFIGURATION
-
-```text
-SSID     : SmartField
-PASSWORD : 12345678
-```
-
----
-
-# 📡 DASHBOARD URL
-
-```text
-http://192.168.4.1
+Sensors → ESP8266 → AI Logic Engine
+                ↓
+         Pump Automation
+                ↓
+      Live Web Dashboard
+                ↓
+      Real-Time User Control
 ```
 
 ---
 
 # 🔌 PIN CONNECTIONS
 
-## L298N ↔ ESP8266
+## L298N → ESP8266
 
-| L298N | ESP8266 |
+| L298N | NodeMCU |
 |---|---|
 | IN1 | D1 |
 | IN2 | D2 |
@@ -150,9 +215,9 @@ http://192.168.4.1
 
 ---
 
-## HC-SR04 ↔ ESP8266
+## HC-SR04 Ultrasonic Sensor
 
-| SENSOR | NODEMCU |
+| HC-SR04 | NodeMCU |
 |---|---|
 | VCC | 3V3 |
 | GND | GND |
@@ -161,9 +226,9 @@ http://192.168.4.1
 
 ---
 
-## SOIL SENSOR ↔ ESP8266
+## Soil Moisture Sensor
 
-| SENSOR | NODEMCU |
+| Sensor | NodeMCU |
 |---|---|
 | VCC | 3V3 |
 | GND | GND |
@@ -171,17 +236,37 @@ http://192.168.4.1
 
 ---
 
-# ⚙️ TECHNOLOGY STACK
+# 🌐 WEB DASHBOARD
+
+The ESP8266 creates a dedicated WiFi network for live monitoring and wireless control.
+
+## WiFi Credentials
 
 ```text
-ESP8266
-ARDUINO C++
-HTML / CSS / JS
-IOT AUTOMATION
-EMBEDDED SYSTEMS
-REAL-TIME DASHBOARD
-SMART AGRICULTURE
+SSID: SmartField
+Password: 12345678
 ```
+
+---
+
+# 📡 DASHBOARD ACCESS
+
+```text
+http://192.168.4.1
+```
+
+---
+
+# 🛠️ TECHNOLOGY STACK
+
+| Technology | Purpose |
+|---|---|
+| ESP8266 | Embedded IoT Controller |
+| Arduino C++ | Firmware Development |
+| HTML/CSS/JavaScript | Dashboard Interface |
+| L298N | Motor Driver |
+| Sensors | Environmental Monitoring |
+| WiFi Server | Real-Time Communication |
 
 ---
 
@@ -205,11 +290,12 @@ Smart-Field-AI/
 
 ---
 
-# 🚀 DEPLOYMENT
+# 🚀 SETUP GUIDE
 
 ## 1️⃣ Install Arduino IDE
 
-Install ESP8266 board package.
+Install:
+- ESP8266 Board Package
 
 ---
 
@@ -231,42 +317,42 @@ NodeMCU 1.0 (ESP8266)
 
 ## 4️⃣ Upload Firmware
 
-Connect the ESP8266 and upload the firmware.
+Connect ESP8266 and upload code.
 
 ---
 
-# 🌌 FUTURE EXPANSION
+# 🌟 FUTURE IMPROVEMENTS
 
-```text
-AI CROP PREDICTION
-WEATHER ANALYTICS
-CLOUD DATABASE
-REMOTE ACCESS
-MOBILE APPLICATION
-SMART FARM ECOSYSTEM
-VOICE CONTROL
-AI YIELD OPTIMIZATION
-```
+- ☁️ Cloud Analytics
+- 📱 Mobile Application
+- 🌦️ Weather Prediction
+- 🤖 AI Crop Recommendation
+- 🔔 Telegram Notifications
+- 🌍 Remote Monitoring
+- 📊 Historical Graph Analytics
 
 ---
 
-# 📚 ENGINEERING DOMAINS
+# 📚 LEARNING OUTCOMES
+
+This project demonstrates:
 
 - Embedded Systems
-- Internet of Things
+- IoT Automation
 - Smart Agriculture
-- Automation Engineering
-- Sensor Networks
-- AI-based Control Systems
-- Real-Time Monitoring
+- Sensor Integration
+- Real-Time Dashboards
+- Automation Logic
+- Wireless Communication
+- AI-Based Monitoring
 
 ---
 
-# 👨‍💻 DEVELOPER
+# 👨‍💻 AUTHOR
 
-## EDIGA AJAY KUMAR
+## Ediga Ajay Kumar
 
-AI • IOT • ROBOTICS • EMBEDDED SYSTEMS
+AI • Robotics • IoT • Embedded Systems Developer
 
 ---
 
@@ -278,16 +364,16 @@ MIT License
 
 # ⭐ SUPPORT
 
-```text
-STAR ⭐ THE REPOSITORY
-FORK 🍴 THE PROJECT
-BUILD 🚀 THE FUTURE OF SMART FARMING
-```
+If you like this project:
+
+⭐ Star the repository  
+🍴 Fork the project  
+📢 Share with others  
 
 ---
 
 <div align="center">
 
-# 🌱 SMART FARMING • AI AUTOMATION • FUTURE TECHNOLOGY 🌱
+# 🌱 AI • AUTOMATION • SMART FARMING • EMBEDDED SYSTEMS
 
 </div>
