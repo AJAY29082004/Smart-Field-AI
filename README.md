@@ -1,92 +1,44 @@
 <div align="center">
 
 # 🌾 Smart Field AI
+
 ### Intelligent Fertilizer Mixer & Irrigation Control System
-
-<table>
-<tr>
-<td width="60%">
-<img src="images/dashboard-ui.png"/>
-</td>
-
-<td width="40%">
-<img src="images/accurate-connections.png"/>
-</td>
-</tr>
-</table>
 
 <br>
 
-![ESP8266](https://img.shields.io/badge/ESP8266-IoT-blue?style=for-the-badge)
-![Arduino](https://img.shields.io/badge/Arduino-Embedded-green?style=for-the-badge)
-![Smart Farming](https://img.shields.io/badge/AI-Smart%20Agriculture-orange?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Working-success?style=for-the-badge)
+<img src="images/dashboard-ui.png" width="100%"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/ESP8266-IoT-blue?style=for-the-badge">
+<img src="https://img.shields.io/badge/Arduino-Embedded-green?style=for-the-badge">
+<img src="https://img.shields.io/badge/AI-Smart%20Agriculture-orange?style=for-the-badge">
+<img src="https://img.shields.io/badge/Status-Working-success?style=for-the-badge">
 
 </div>
 
 ---
 
-# 🚀 Overview
+# 🚀 Smart Agriculture Automation
 
-Smart Field AI is an advanced AI-powered smart agriculture system designed to automate:
+Smart Field AI is an IoT-powered intelligent agriculture system designed to automate irrigation and fertilizer distribution using real-time sensor monitoring and embedded control systems.
 
-- 🌱 Smart Irrigation
-- 💧 Water Pump Control
-- 🧪 Fertilizer Mixing
-- 📊 Real-Time Monitoring
-- 📡 IoT Dashboard Control
+The system combines:
 
-The system intelligently manages irrigation and fertilizer distribution using live sensor data and automated control logic.
-
----
-
-# ✨ Features
-
-<table>
-<tr>
-<td>✅ Soil Moisture Monitoring</td>
-<td>✅ Automatic Irrigation</td>
-</tr>
-
-<tr>
-<td>✅ Fertilizer Mixing Control</td>
-<td>✅ Real-Time Dashboard</td>
-</tr>
-
-<tr>
-<td>✅ Tank Level Monitoring</td>
-<td>✅ AUTO / MANUAL Modes</td>
-</tr>
-
-<tr>
-<td>✅ Wireless IoT Control</td>
-<td>✅ Smart Pump Automation</td>
-</tr>
-</table>
+- 🌱 Soil Moisture Analysis
+- 💧 Smart Irrigation
+- 🧪 Fertilizer Mixing Automation
+- 📡 Real-Time IoT Dashboard
+- ⚡ Pump Control System
+- 🤖 Embedded AI Logic
 
 ---
 
-# 🖥️ Smart Dashboard & Hardware Architecture
+# 🖥️ Dashboard Interface
 
 <div align="center">
 
-<table>
-<tr>
-
-<td align="center">
-<img src="images/dashboard-preview.png" width="100%"/>
-<br>
-<b>🌐 Real-Time Smart Dashboard</b>
-</td>
-
-<td align="center">
-<img src="images/accurate-connections.png" width="100%"/>
-<br>
-<b>🔌 Complete Hardware Schematic</b>
-</td>
-
-</tr>
-</table>
+<img src="images/dashboard-ui.png" width="95%"/>
 
 </div>
 
@@ -96,27 +48,27 @@ The system intelligently manages irrigation and fertilizer distribution using li
 
 <div align="center">
 
-<img src="images/prototype.jpg" width="80%"/>
+<img src="images/prototype.jpg" width="85%"/>
 
 </div>
 
 ---
 
-# 🧪 AI Smart Fertilizer Mixer System
+# 🧪 Smart Fertilizer Mixing System
 
 <div align="center">
 
-<img src="images/smart-fertilizer-system.jpg" width="80%"/>
+<img src="images/smart-fertilizer-system.jpg" width="85%"/>
 
 </div>
 
 ---
 
-# 🔌 Wiring Diagram
+# 🔌 Hardware Architecture
 
 <div align="center">
 
-<img src="images/wiring-diagram.png" width="95%"/>
+<img src="images/accurate-connections.png" width="95%"/>
 
 </div>
 
@@ -128,8 +80,8 @@ The system intelligently manages irrigation and fertilizer distribution using li
 |---|---|
 | ESP8266 NodeMCU | 1 |
 | L298N Motor Driver | 1 |
-| Soil Moisture Sensor | 1 |
 | HC-SR04 Ultrasonic Sensor | 1 |
+| Soil Moisture Sensor | 1 |
 | DC Water Pumps | 2 |
 | 18650 Battery Pack | 1 |
 | Jumper Wires | Multiple |
@@ -139,11 +91,13 @@ The system intelligently manages irrigation and fertilizer distribution using li
 # 🧠 System Workflow
 
 ```text
-Soil Sensor → ESP8266 → AI Decision Logic
+Soil Sensor → ESP8266 Processing
              ↓
-      Water/Fertilizer Control
+      AI Decision Logic
              ↓
-      Live Dashboard Monitoring
+     Water / Fertilizer Control
+             ↓
+      Live IoT Dashboard
 ```
 
 ---
@@ -163,9 +117,9 @@ Soil Sensor → ESP8266 → AI Decision Logic
 
 ---
 
-## HC-SR04 Ultrasonic Sensor
+## Ultrasonic Sensor
 
-| Sensor Pin | NodeMCU |
+| HC-SR04 | NodeMCU |
 |---|---|
 | VCC | 3V3 |
 | GND | GND |
@@ -176,7 +130,7 @@ Soil Sensor → ESP8266 → AI Decision Logic
 
 ## Soil Moisture Sensor
 
-| Sensor Pin | NodeMCU |
+| Sensor | NodeMCU |
 |---|---|
 | VCC | 3V3 |
 | GND | GND |
@@ -186,7 +140,7 @@ Soil Sensor → ESP8266 → AI Decision Logic
 
 # 🌐 Web Dashboard
 
-The ESP8266 hosts its own WiFi network for real-time control and monitoring.
+The ESP8266 creates its own WiFi access point for monitoring and control.
 
 ## WiFi Credentials
 
@@ -211,9 +165,9 @@ http://192.168.4.1
 |---|---|
 | ESP8266 | IoT Controller |
 | Arduino C++ | Embedded Programming |
-| HTML/CSS/JS | Web Dashboard |
-| L298N | Motor/Pump Driver |
-| Sensors | Data Collection |
+| HTML/CSS/JS | Dashboard Interface |
+| L298N | Pump Driver |
+| Sensors | Environmental Monitoring |
 | WiFi Server | Real-Time Communication |
 
 ---
@@ -225,7 +179,6 @@ Smart-Field-AI/
 │
 ├── images/
 │   ├── dashboard-ui.png
-│   ├── dashboard-preview.png
 │   ├── prototype.jpg
 │   ├── smart-fertilizer-system.jpg
 │   ├── wiring-diagram.png
@@ -266,15 +219,15 @@ NodeMCU 1.0 (ESP8266)
 
 ## 4️⃣ Upload Code
 
-Connect ESP8266 and upload the code.
+Connect the ESP8266 and upload the code.
 
 ---
 
 # 🌟 Future Improvements
 
 - ☁️ Cloud Database Integration
-- 📱 Mobile Application
-- 🌦️ Weather Prediction
+- 📱 Mobile App Connectivity
+- 🌦️ Weather Prediction System
 - 📈 Historical Analytics
 - 🤖 AI Crop Recommendation
 - 🔔 Telegram Notifications
@@ -290,10 +243,9 @@ This project demonstrates:
 - Embedded Systems
 - Smart Agriculture
 - Sensor Integration
-- Web Dashboard Design
-- Real-Time Monitoring
 - Automation Logic
-- AI-Based Control Systems
+- Real-Time Monitoring
+- Web Dashboard Development
 
 ---
 
@@ -323,6 +275,6 @@ If you like this project:
 
 <div align="center">
 
-### 🌱 Smart Farming • AI Automation • IoT Innovation
+### 🌱 Smart Farming • AI Automation • Embedded Innovation
 
 </div>
